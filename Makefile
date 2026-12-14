@@ -7,7 +7,7 @@ packages:
 
 .PHONY: zsh
 zsh:
-	stow --no-folding -t ~ zsh
+	stow --no-folding -t ~ zsh uwsm
 	[ "$$(getent passwd "$$USER" | cut -d: -f7)" = /usr/bin/zsh ] || chsh -s /usr/bin/zsh
 
 .PHONY: git

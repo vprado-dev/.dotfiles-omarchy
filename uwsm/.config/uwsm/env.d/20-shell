@@ -1,0 +1,2 @@
+# Login shell for terminals launched from the desktop session
+export SHELL=/usr/bin/zsh
